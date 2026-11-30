@@ -5,7 +5,7 @@ export const copy = Object.freeze({
  precisionFailed:'Precision attempt failed',
  precisionRetry:'You can still protect your Precision streak by winning another size in Precision Mode today.',
  precisionExhausted:'No remaining daily sizes can protect your Precision streak today. Completing any daily in Normal Mode still counts.',
- alwaysOn:'Precision mode always-on',
+ alwaysOn:'Precision Mode always-on',
  warnings:'Show precision warnings',
  resetTitle:'Reset all moves?',
  resetBody:'This will not reset the timer',
